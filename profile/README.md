@@ -1,4 +1,10 @@
-# Charterlock
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/charterlock/.github/main/profile/assets/charterlock-blueprint-horizontal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/charterlock/.github/main/profile/assets/charterlock-blueprint-horizontal.svg">
+    <img src="https://raw.githubusercontent.com/charterlock/.github/main/profile/assets/charterlock-blueprint-horizontal.svg" alt="Charterlock — Engineering standards, enforced." width="440">
+  </picture>
+</p>
 
 **Engineering governance for AI coding agents.**
 *Make AI coding agents follow your engineering process — and prove the result.*
