@@ -34,10 +34,25 @@ We do not replace coding agents. We **govern** their work:
 - a **deterministic program** enforces order, gates and evidence;
 - a **human** decides at the boundaries (specification, trade-offs, delivery).
 
+## The workflow
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/charterlock/.github/main/profile/assets/charterlock-workflow.svg" alt="From validated ticket to trusted PR: acceptance tests approved and locked, implementation with tests untouched, deterministic verify-us gate, independent review and human gate, PR opened and merged by a human." width="100%">
+</p>
+
+One validated ticket — concrete examples `S1..Sn`, frozen — flows through acceptance tests
+(red, approved, locked), implementation, the deterministic `verify-us` gate, independent
+review and a named human gate, to an opened pull request. Every claim carries its proof,
+tied to the delivered `tree_oid`.
+
 ## What we are building
 
 A **craft harness** for software teams — encoded in executable workflows, gates and
 evidence, not just in a document.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/charterlock/.github/main/profile/assets/charterlock-harness-vs-loop.svg" alt="A loop hopes. A harness proves. Ad hoc loop versus Charterlock harness." width="100%">
+</p>
 
 ### 1. Engineering method
 
@@ -100,6 +115,12 @@ Not in the MVP:
 - AI-generated workflows or predictive analytics;
 - 100% “dark factory” delivery: no automatic merge, humans stay at the boundaries;
 - a general-purpose enterprise knowledge graph, a code assistant, or consulting.
+
+## Anatomy of a node contract
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/charterlock/.github/main/profile/assets/charterlock-graph-contract.svg" alt="A graph is a contract, not a drawing: node with executable check, named human gate, bounded max, pass and fail edges, observable stop and suspension with owner." width="100%">
+</p>
 
 ## What we believe
 
